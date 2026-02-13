@@ -1,0 +1,38 @@
+# Consolidated requirements for all models in final_paper
+
+# Core dependencies
+torch>=2.0.0
+numpy>=1.23.0,<2.0.0
+gymnasium>=0.26.3
+gym==0.18.3  # For GTrXL compatibility
+stable-baselines3>=2.0.0
+sb3-contrib>=2.0.0
+
+# RLlib models (SHM, FFM, MLP, GRU)
+ray[rllib]==2.3.0
+pandas>=2.0.0
+scipy>=1.10.0
+
+# Stable Baselines 3 (PPO-LSTM)
+stable-baselines3>=2.0.0
+sb3-contrib>=2.0.0
+
+# PopGym framework
+dnc==1.1.0
+einops>=0.4.1
+opt_einsum==3.3.0
+pykeops==2.2.3
+
+# Memory-gym for GTrXL
+memory-gym
+
+# Visualization and logging
+matplotlib>=3.5.0
+tensorboard>=2.0.0
+
+# Utilities
+docopt==0.6.2
+ruamel.yaml
+protobuf==3.20.3
+reprint==0.6.0
+tblib

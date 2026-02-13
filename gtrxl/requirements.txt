@@ -1,0 +1,21 @@
+# Requirements for GTrXL
+
+torch>=2.0.0
+numpy>=1.23.0
+gym==0.18.3
+gymnasium>=0.29.1
+einops>=0.4.1
+memory-gym
+matplotlib>=3.5.0
+tensorboard>=2.0.0
+docopt==0.6.2
+ruamel.yaml
+protobuf==3.20.3
+reprint==0.6.0
+tblib
+pandas>=1.5.0
+tqdm>=4.65.0
+
+# Optional: Additional environments
+gym-minigrid==1.0.2
+

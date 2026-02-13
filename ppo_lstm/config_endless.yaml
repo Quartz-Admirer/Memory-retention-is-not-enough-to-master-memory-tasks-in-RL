@@ -1,0 +1,145 @@
+run_id: "ppo_lstm_endless_"
+n_runs: 10
+seed: 42
+
+training:
+  total_timesteps: 4000000
+  n_envs: 16
+  n_steps: 128
+  batch_size: 512
+  n_epochs: 10
+  learning_rate:
+    type: linear
+    initial: 0.0003
+    final: 0.00001
+  ent_coef: 0.1
+  lstm_hidden_size: 128
+
+env:
+  train:
+    lengths:
+      mode: "fixed"
+      max: 5
+    num_corridors: 3
+    penalty: -1.0
+    goal_reward: 1.0
+  eval:
+    eval_episodes: 100
+    seeds:
+      - 2
+      - 3
+      - 4
+      - 6
+      - 10
+      - 12
+      - 14
+      - 16
+      - 17
+      - 18
+      - 20
+      - 21
+      - 22
+      - 23
+      - 25
+      - 29
+      - 31
+      - 32
+      - 33
+      - 35
+      - 36
+      - 40
+      - 43
+      - 44
+      - 45
+      - 47
+      - 48
+      - 52
+      - 53
+      - 54
+      - 55
+      - 56
+      - 63
+      - 64
+      - 67
+      - 70
+      - 72
+      - 73
+      - 78
+      - 80
+      - 81
+      - 82
+      - 89
+      - 90
+      - 91
+      - 92
+      - 94
+      - 98
+      - 101
+      - 104
+      - 1
+      - 5
+      - 7
+      - 8
+      - 9
+      - 11
+      - 13
+      - 15
+      - 19
+      - 24
+      - 26
+      - 27
+      - 28
+      - 30
+      - 34
+      - 37
+      - 38
+      - 39
+      - 41
+      - 42
+      - 46
+      - 49
+      - 50
+      - 51
+      - 57
+      - 58
+      - 59
+      - 60
+      - 61
+      - 62
+      - 65
+      - 66
+      - 68
+      - 69
+      - 71
+      - 74
+      - 75
+      - 76
+      - 77
+      - 79
+      - 83
+      - 84
+      - 85
+      - 86
+      - 87
+      - 88
+      - 93
+      - 95
+      - 96
+      - 97
+
+validation:
+  enabled: true
+  val_every_updates: 10
+  metric: "success_rate"
+
+checkpointing:
+  enabled: true
+  dir: "./models"
+  best_metric: "success_rate"
+  mode: "max"
+  save_interval_updates: 0  # 0 to disable periodic non-best saves
+
+wandb:
+  enabled: false
+  project: "ppo-lstm-endless-tmaze"
+
