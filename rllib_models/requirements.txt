@@ -1,0 +1,18 @@
+# Requirements for RLlib models (SHM, FFM, MLP, GRU)
+
+torch>=2.0.0
+numpy>=1.23.0,<2.0.0
+gymnasium>=0.26.3
+ray[rllib]==2.48.0
+pandas>=2.0.0
+scipy>=1.10.0
+
+# PopGym dependencies
+dnc==1.1.0
+einops>=0.4.1
+opt_einsum==3.3.0
+pykeops==2.2.3
+
+# Utilities
+matplotlib>=3.5.0
+
